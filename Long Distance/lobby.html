@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duo — Lobby</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <span class="logo">Duo</span>
+      <button class="btn btn-ghost" id="leave-btn" style="font-size:0.875rem">Leave</button>
+    </header>
+
+    <main>
+      <div class="lobby-wrap">
+
+        <!-- Room code -->
+        <div class="room-code-banner">
+          <div>
+            <span class="room-code-label">Room code</span>
+            <span class="room-code-value" id="room-code">------</span>
+          </div>
+          <button class="btn btn-secondary" id="copy-code-btn">Copy code</button>
+        </div>
+
+        <!-- Players -->
+        <div class="players-section">
+          <div class="section-title">Players</div>
+          <div class="players-grid">
+            <div id="player-me"></div>
+            <div class="vs-divider">VS</div>
+            <div id="player-them"></div>
+          </div>
+        </div>
+
+        <!-- Game selection (host only, shown via JS) -->
+        <div class="game-select-section" id="game-select-section" style="display:none">
+          <div class="section-title">Choose a game</div>
+          <div class="game-cards-grid" id="game-cards-grid"></div>
+        </div>
+
+        <!-- Guest: selected game display -->
+        <p class="selected-game-display" id="selected-game-display" style="display:none"></p>
+
+        <!-- Actions -->
+        <div class="lobby-actions">
+          <p class="lobby-status" id="lobby-status"></p>
+          <div class="lobby-btn-row">
+            <button class="btn btn-secondary" id="ready-btn">Ready</button>
+            <button class="btn btn-primary" id="start-btn" style="display:none" disabled>
+              Start Game
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/lobby.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mini games for long-distance couples and friends." />
+  <title>Duo — Play Together</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="site-header">
+      <span class="logo">Duo</span>
+    </header>
+
+    <main>
+      <div class="home-hero">
+        <h1>Play together,<br>stay close.</h1>
+        <p>Mini games for long-distance couples and friends.</p>
+      </div>
+
+      <div class="home-cards">
+        <!-- Create Room -->
+        <div class="home-card">
+          <h2>Create a room</h2>
+          <div class="form-group">
+            <label class="form-label" for="create-name">Your name</label>
+            <input
+              class="input"
+              type="text"
+              id="create-name"
+              placeholder="e.g. Alex"
+              maxlength="24"
+              autocomplete="nickname"
+            />
+          </div>
+          <button class="btn btn-primary" id="create-btn">Create Room</button>
+          <p class="error-msg" id="create-error" role="alert"></p>
+        </div>
+
+        <div class="home-divider">or</div>
+
+        <!-- Join Room -->
+        <div class="home-card">
+          <h2>Join a room</h2>
+          <div class="form-group">
+            <label class="form-label" for="join-name">Your name</label>
+            <input
+              class="input"
+              type="text"
+              id="join-name"
+              placeholder="e.g. Jordan"
+              maxlength="24"
+              autocomplete="nickname"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="join-code">Room code</label>
+            <input
+              class="input code-input"
+              type="text"
+              id="join-code"
+              placeholder="ABCDEF"
+              maxlength="6"
+              autocomplete="off"
+              spellcheck="false"
+            />
+          </div>
+          <button class="btn btn-primary" id="join-btn">Join Room</button>
+          <p class="error-msg" id="join-error" role="alert"></p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/index.js"></script>
+</body>
+</html>
